@@ -1,0 +1,12 @@
+PASS  absorbed coefs == explicit-dummy PPML  max|diff|=2.22e-16  absorbed=[ 0.328132 -0.193632] dummies=[ 0.328132 -0.193632]
+PASS  converged  7 iters
+PASS  recovers true DGP within 4 SE  z=[0.4  0.31]
+PASS  3-way FE converges  6 iters
+PASS  3-way FE recovers truth within 4 SE  beta=0.2932 se=0.0558
+PASS  3-way absorbed == explicit dummies  |diff|=9.44e-16
+PASS  guard catches regressor absorbed by FE
+PASS  cluster SE within 25% of cluster bootstrap  rel=[0.042 0.046] clust=[0.0727 0.019 ] boot=[0.0759 0.0199] (B=300)
+PASS  handles many zeros  share zero=0.32 N=350
+PASS  rejects negative y
+
+ALL CHECKS PASSED

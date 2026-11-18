@@ -1,0 +1,9 @@
+MAIN true -20.18 n 66 k 0 p1 0.0149
+excl cuts Aug-Dec 2025 n 61 min -7.72 p1 0.0161
+nonoverlap n 11 min -11.27 p1 0.0833
+placebo mean/sd/min/max 2.0 4.7 -11.3 13.0
+ch73 -5.0 mean 7.0 p1 0.033 p2 0.475
+ch72 -10.6 mean -0.5 p1 0.246 p2 0.393
+ch76 -6.0 mean 1.5 p1 0.295 p2 0.59
+fert_n -46.3 mean 14.6 p1 0.016 p2 0.213
+cement -9.1 mean -1.7 p1 0.246 p2 0.344

@@ -1,0 +1,18 @@
+donors 659
+
+all covered: pre-RMSPE=0.050  gap 2025H2=+17.5%  gap 2026H1=-10.4%  top weights={}
+  top donors {'2713': 0.13, '5004': 0.11, '4412': 0.08, '2820': 0.06, '2610': 0.06}
+  placebos n=60 (pre-fit ok n=38): mean post gap +2.9% sd 28.3pp; as negative=8; p=(1+k)/(1+n)=0.231
+
+steel (72,73): pre-RMSPE=0.095  gap 2025H2=+18.8%  gap 2026H1=-9.1%  top weights={}
+  top donors {'5004': 0.14, '2713': 0.12, '4412': 0.1, '2610': 0.09, '2805': 0.08}
+  placebos n=60 (pre-fit ok n=50): mean post gap +2.4% sd 29.9pp; as negative=11; p=(1+k)/(1+n)=0.235
+
+aluminium: pre-RMSPE=0.018  gap 2025H2=+14.6%  gap 2026H1=-5.4%  top weights={}
+  top donors {'5510': 0.11, '2841': 0.06, '4105': 0.05, '8105': 0.05, '8110': 0.05}
+  placebos n=60 (pre-fit ok n=18): mean post gap -3.0% sd 11.2pp; as negative=7; p=(1+k)/(1+n)=0.421
+
+fertiliser: pre-RMSPE=0.139  gap 2025H2=+13.5%  gap 2026H1=-25.9%  top weights={}
+  top donors {'2711': 0.27, '2815': 0.13, '7501': 0.09, '6913': 0.08, '7108': 0.08}
+  placebos n=60 (pre-fit ok n=57): mean post gap -0.3% sd 31.6pp; as negative=6; p=(1+k)/(1+n)=0.121
+DONE

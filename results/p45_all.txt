@@ -1,0 +1,185 @@
+========================================================================================================
+A. MAIN DiD — definitive regime, cut 2026-01
+========================================================================================================
+
+A1 value, all products
+  PPML  N=442980  absorbed=['pk', 'pt', 'k']  cluster=45 clusters  iters=15  converged=True
+  term                          coef       se       z        p   exp(b)      pct        [95% CI pct]
+  did                        -0.1518   0.0359   -4.23    0.000    0.859   -14.1%   [ -19.9%,  -7.8%]
+
+A2 quantity, all products
+  PPML  N=439024  absorbed=['pk', 'pt', 'k']  cluster=45 clusters  iters=16  converged=True
+  term                          coef       se       z        p   exp(b)      pct        [95% CI pct]
+  did                        -0.2321   0.1145   -2.03    0.043    0.793   -20.7%   [ -36.7%,  -0.8%]
+
+========================================================================================================
+C. WITHIN-CHAPTER DESIGNS
+========================================================================================================
+
+C-ch73 value — iron/steel articles ch.73
+  PPML  N=104132  absorbed=['pk', 'pt', 'k']  cluster=45 clusters  iters=15  converged=True
+  term                          coef       se       z        p   exp(b)      pct        [95% CI pct]
+  did                         0.0904   0.0259    3.49    0.000    1.095     9.5%   [   4.0%,  15.1%]
+
+C-ch76 value — aluminium ch.76
+  PPML  N=62473  absorbed=['pk', 'pt', 'k']  cluster=45 clusters  iters=15  converged=True
+  term                          coef       se       z        p   exp(b)      pct        [95% CI pct]
+  did                        -0.0982   0.0842   -1.17    0.243    0.906    -9.4%   [ -23.1%,   6.9%]
+
+C-ch72 value — iron & steel ch.72 vs ferro-alloys/scrap
+  PPML  N=124014  absorbed=['pk', 'pt', 'k']  cluster=45 clusters  iters=16  converged=True
+  term                          coef       se       z        p   exp(b)      pct        [95% CI pct]
+  did                        -0.1754   0.1653   -1.06    0.289    0.839   -16.1%   [ -39.3%,  16.0%]
+
+C-fert_n value — fertilisers N/NPK vs P/K
+  PPML  N=35950  absorbed=['pk', 'pt', 'k']  cluster=45 clusters  iters=16  converged=True
+  term                          coef       se       z        p   exp(b)      pct        [95% CI pct]
+  did                        -0.5767   0.2423   -2.38    0.017    0.562   -43.8%   [ -65.1%,  -9.7%]
+
+C-cement value — cement vs articles of cement
+  PPML  N=20769  absorbed=['pk', 'pt', 'k']  cluster=45 clusters  iters=14  converged=True
+  term                          coef       se       z        p   exp(b)      pct        [95% CI pct]
+  did                        -0.1266   0.1316   -0.96    0.336    0.881   -11.9%   [ -31.9%,  14.0%]
+
+========================================================================================================
+D. TIMING / PLACEBO
+========================================================================================================
+
+D1 placebo at EP resolution 2021-03 (sample ends 2023-09)
+  PPML  N=260262  absorbed=['pk', 'pt', 'k']  cluster=45 clusters  iters=14  converged=True
+  term                          coef       se       z        p   exp(b)      pct        [95% CI pct]
+  did                         0.0581   0.0346    1.68    0.093    1.060     6.0%   [  -1.0%,  13.4%]
+
+D2 transitional phase 2023-10 (sample ends 2025-12)
+  PPML  N=400596  absorbed=['pk', 'pt', 'k']  cluster=45 clusters  iters=14  converged=True
+  term                          coef       se       z        p   exp(b)      pct        [95% CI pct]
+  did                         0.0900   0.0513    1.75    0.080    1.094     9.4%   [  -1.1%,  21.0%]
+
+D3 placebo one year early 2025-01 (sample ends 2025-12)
+  PPML  N=400596  absorbed=['pk', 'pt', 'k']  cluster=45 clusters  iters=14  converged=True
+  term                          coef       se       z        p   exp(b)      pct        [95% CI pct]
+  did                         0.0964   0.0494    1.95    0.051    1.101    10.1%   [  -0.0%,  21.3%]
+
+========================================================================================================
+E. EVENT STUDY, monthly, base 2025-12
+========================================================================================================
+
+E1 event study (value)
+  PPML  N=106730  absorbed=['pk', 'pt', 'k']  cluster=45 clusters  iters=15  converged=True
+  term                          coef       se       z        p   exp(b)      pct        [95% CI pct]
+  cbam_x_2024-07             -0.2268   0.1222   -1.86    0.063    0.797   -20.3%   [ -37.3%,   1.3%]
+  cbam_x_2024-08             -0.3861   0.1190   -3.25    0.001    0.680   -32.0%   [ -46.2%, -14.2%]
+  cbam_x_2024-09             -0.4539   0.1171   -3.87    0.000    0.635   -36.5%   [ -49.5%, -20.1%]
+  cbam_x_2024-10             -0.1849   0.1227   -1.51    0.132    0.831   -16.9%   [ -34.6%,   5.7%]
+  cbam_x_2024-11             -0.4188   0.1347   -3.11    0.002    0.658   -34.2%   [ -49.5%, -14.3%]
+  cbam_x_2024-12             -0.3829   0.1170   -3.27    0.001    0.682   -31.8%   [ -45.8%, -14.2%]
+  cbam_x_2025-01             -0.1755   0.1335   -1.31    0.189    0.839   -16.1%   [ -35.4%,   9.0%]
+  cbam_x_2025-02             -0.3929   0.1184   -3.32    0.001    0.675   -32.5%   [ -46.5%, -14.9%]
+  cbam_x_2025-03             -0.4469   0.1110   -4.02    0.000    0.640   -36.0%   [ -48.6%, -20.5%]
+  cbam_x_2025-04             -0.2635   0.1416   -1.86    0.063    0.768   -23.2%   [ -41.8%,   1.4%]
+  cbam_x_2025-05             -0.4617   0.1226   -3.77    0.000    0.630   -37.0%   [ -50.4%, -19.9%]
+  cbam_x_2025-06             -0.3845   0.1101   -3.49    0.000    0.681   -31.9%   [ -45.1%, -15.5%]
+  cbam_x_2025-07             -0.2513   0.1152   -2.18    0.029    0.778   -22.2%   [ -37.9%,  -2.5%]
+  cbam_x_2025-08             -0.4183   0.1055   -3.96    0.000    0.658   -34.2%   [ -46.5%, -19.1%]
+  cbam_x_2025-09             -0.4612   0.1099   -4.20    0.000    0.631   -36.9%   [ -49.2%, -21.8%]
+  cbam_x_2025-10             -0.1282   0.1142   -1.12    0.262    0.880   -12.0%   [ -29.7%,  10.0%]
+  cbam_x_2025-11             -0.3198   0.0829   -3.86    0.000    0.726   -27.4%   [ -38.3%, -14.6%]
+  cbam_x_2026-01             -0.4227   0.1321   -3.20    0.001    0.655   -34.5%   [ -49.4%, -15.1%]
+  cbam_x_2026-02             -0.7070   0.1035   -6.83    0.000    0.493   -50.7%   [ -59.7%, -39.6%]
+  cbam_x_2026-03             -0.6423   0.1002   -6.41    0.000    0.526   -47.4%   [ -56.8%, -36.0%]
+  cbam_x_2026-04             -0.4006   0.1175   -3.41    0.001    0.670   -33.0%   [ -46.8%, -15.7%]
+  cbam_x_2026-05             -0.6009   0.1050   -5.72    0.000    0.548   -45.2%   [ -55.4%, -32.6%]
+  cbam_x_2026-06             -0.5202   0.1102   -4.72    0.000    0.594   -40.6%   [ -52.1%, -26.2%]
+  cbam_x_2026-07             -0.3579   0.1059   -3.38    0.001    0.699   -30.1%   [ -43.2%, -14.0%]
+  cbam_x_2026-08             -0.5662   0.0878   -6.45    0.000    0.568   -43.2%   [ -52.2%, -32.6%]
+
+========================================================================================================
+F. DE MINIMIS TEST — 50t threshold from 2026-01 exempts small flows
+   split partner-product series by mean monthly tonnes in 2024-2025
+========================================================================================================
+
+F-small: <50 t/month  (cells=330,740, series=3,595)
+  PPML  N=330740  absorbed=['pk', 'pt', 'k']  cluster=45 clusters  iters=13  converged=True
+  term                          coef       se       z        p   exp(b)      pct        [95% CI pct]
+  did                        -0.1074   0.1411   -0.76    0.446    0.898   -10.2%   [ -31.9%,  18.4%]
+
+F-medium: 50-1000 t/month  (cells=63,848, series=694)
+  PPML  N=63542  absorbed=['pk', 'pt', 'k']  cluster=43 clusters  iters=9  converged=True
+  term                          coef       se       z        p   exp(b)      pct        [95% CI pct]
+  did                        -0.3227   0.1348   -2.39    0.017    0.724   -27.6%   [ -44.4%,  -5.7%]
+
+F-large: >=1000 t/month  (cells=48,392, series=526)
+  PPML  N=48251  absorbed=['pk', 'pt', 'k']  cluster=41 clusters  iters=8  converged=True
+  term                          coef       se       z        p   exp(b)      pct        [95% CI pct]
+  did                        -0.0933   0.0578   -1.61    0.106    0.911    -8.9%   [ -18.7%,   2.0%]
+
+========================================================================================================
+G. UNIT VALUES — value falls less than quantity?
+========================================================================================================
+
+G1 unit value (EUR/tonne), PPML
+  PPML  N=212864  absorbed=['pk', 'pt', 'k']  cluster=45 clusters  iters=10  converged=True
+  term                          coef       se       z        p   exp(b)      pct        [95% CI pct]
+  did                        -0.3367   0.3435   -0.98    0.327    0.714   -28.6%   [ -63.6%,  40.0%]
+
+========================================================================================================
+H. BY SECTOR
+========================================================================================================
+
+H-steel72
+  PPML  N=124014  absorbed=['pk', 'pt', 'k']  cluster=45 clusters  iters=16  converged=True
+  term                          coef       se       z        p   exp(b)      pct        [95% CI pct]
+  did                        -0.1754   0.1653   -1.06    0.289    0.839   -16.1%   [ -39.3%,  16.0%]
+
+H-steel73
+  PPML  N=104132  absorbed=['pk', 'pt', 'k']  cluster=45 clusters  iters=15  converged=True
+  term                          coef       se       z        p   exp(b)      pct        [95% CI pct]
+  did                         0.0904   0.0259    3.49    0.000    1.095     9.5%   [   4.0%,  15.1%]
+
+H-alu76
+  PPML  N=62473  absorbed=['pk', 'pt', 'k']  cluster=45 clusters  iters=15  converged=True
+  term                          coef       se       z        p   exp(b)      pct        [95% CI pct]
+  did                        -0.0982   0.0842   -1.17    0.243    0.906    -9.4%   [ -23.1%,   6.9%]
+
+H-fert
+  PPML  N=35950  absorbed=['pk', 'pt', 'k']  cluster=45 clusters  iters=16  converged=True
+  term                          coef       se       z        p   exp(b)      pct        [95% CI pct]
+  did                        -0.5767   0.2423   -2.38    0.017    0.562   -43.8%   [ -65.1%,  -9.7%]
+
+H-cement
+  PPML  N=20769  absorbed=['pk', 'pt', 'k']  cluster=45 clusters  iters=14  converged=True
+  term                          coef       se       z        p   exp(b)      pct        [95% CI pct]
+  did                        -0.1266   0.1316   -0.96    0.336    0.881   -11.9%   [ -31.9%,  14.0%]
+
+========================================================================================================
+I. VIETNAM AND COMPARATORS — share of CBAM goods in EU-bound exports, 2025
+========================================================================================================
+cbam     total_bn  cbam_share
+partner                      
+CN         24.264       0.704
+TR         13.063       0.809
+GB          8.666       0.717
+IN          6.084       0.868
+US          5.628       0.715
+RU          5.614       0.871
+KR          4.712       0.873
+CA          3.620       0.717
+UA          3.602       0.919
+TW          3.541       0.969
+VN          3.032       0.815
+EG          2.989       0.933
+ID          2.615       0.901
+CL          2.149       0.095
+BR          2.136       0.666
+AE          1.900       0.961
+JP          1.894       0.764
+BH          1.479       1.000
+DZ          1.346       0.990
+ZA          1.344       0.729
+
+========================================================================================================
+Z. CLUSTER BOOTSTRAP for A1 (60 replicates)
+========================================================================================================
+  bootstrap SE=0.0386 (analytic 0.0359)  95% CI [-20.6%, -8.0%]  B_used=60  [200s]
+
+DONE

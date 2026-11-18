@@ -1,0 +1,52 @@
+========================================================================================================
+CONFOUND: EU Regulation 2026/1384 replaced the steel safeguard and applies from 1 July 2026
+(out-of-quota duty 25% -> 50%). The post-window Jan-Aug 2026 therefore mixes two policies.
+========================================================================================================
+
+--- 1. CLEAN WINDOW: post = 2026-01..2026-06 only (drop Jul-Aug 2026) ---
+
+N1 value, all products, post=Jan-Jun 2026
+  PPML  N=432270  absorbed=['pk', 'pt', 'k']  cluster=45 clusters  iters=14  converged=True
+  term                          coef       se       z        p   exp(b)      pct        [95% CI pct]
+  did                        -0.1720   0.0357   -4.82    0.000    0.842   -15.8%   [ -21.5%,  -9.7%]
+
+N2 quantity, all products, post=Jan-Jun 2026
+  PPML  N=428400  absorbed=['pk', 'pt', 'k']  cluster=45 clusters  iters=16  converged=True
+  term                          coef       se       z        p   exp(b)      pct        [95% CI pct]
+  did                        -0.2312   0.1091   -2.12    0.034    0.794   -20.6%   [ -35.9%,  -1.7%]
+
+--- 2. ONLY Jul-Aug 2026 as post (steel regime active) ---
+
+N3 value, post=Jul-Aug 2026 (CBAM + new steel regime)
+  PPML  N=411510  absorbed=['pk', 'pt', 'k']  cluster=45 clusters  iters=15  converged=True
+  term                          coef       se       z        p   exp(b)      pct        [95% CI pct]
+  did                        -0.0898   0.0489   -1.84    0.066    0.914    -8.6%   [ -16.9%,   0.6%]
+
+--- 3. NON-STEEL ONLY (aluminium, fertilisers, cement, chemicals): not in the steel regime ---
+  cells=206,080 sectors=['alu76', 'cement', 'chem', 'fert', 'othermetal']
+
+N4 value, non-steel, post=Jan-Aug 2026
+  PPML  N=205820  absorbed=['pk', 'pt', 'k']  cluster=45 clusters  iters=14  converged=True
+  term                          coef       se       z        p   exp(b)      pct        [95% CI pct]
+  did                        -0.1825   0.1426   -1.28    0.200    0.833   -16.7%   [ -37.0%,  10.2%]
+
+N5 value, non-steel, post=Jan-Jun 2026 (cleanest)
+  PPML  N=200530  absorbed=['pk', 'pt', 'k']  cluster=45 clusters  iters=13  converged=True
+  term                          coef       se       z        p   exp(b)      pct        [95% CI pct]
+  did                        -0.2560   0.1267   -2.02    0.043    0.774   -22.6%   [ -39.6%,  -0.8%]
+
+--- 4. STEEL ONLY, clean window Jan-Jun 2026 ---
+
+N6 value, steel only, post=Jan-Jun 2026
+  PPML  N=231181  absorbed=['pk', 'pt', 'k']  cluster=45 clusters  iters=16  converged=True
+  term                          coef       se       z        p   exp(b)      pct        [95% CI pct]
+  did                        -0.0440   0.0480   -0.92    0.359    0.957    -4.3%   [ -12.9%,   5.1%]
+
+--- 5. Unit values, clean window ---
+
+N7 unit value EUR/tonne, post=Jan-Jun 2026
+  PPML  N=208393  absorbed=['pk', 'pt', 'k']  cluster=45 clusters  iters=10  converged=True
+  term                          coef       se       z        p   exp(b)      pct        [95% CI pct]
+  did                        -0.1894   0.2106   -0.90    0.368    0.827   -17.3%   [ -45.2%,  25.0%]
+
+DONE

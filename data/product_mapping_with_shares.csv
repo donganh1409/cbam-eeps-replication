@@ -1,0 +1,127 @@
+code,level,cbam,sector,ctrl_group,imports_2025_eur_m,share_in_group_pct,coverage_certainty,note
+250700,HS6,1,cement,cement,343.0,0.4,partial (Annex I covers CN 2507 00 80 only),kaolinic clays (Annex I: 25070080 only; HS6 is broader - FLAG)
+252310,HS6,1,cement,cement,376.2,0.44,full,cement clinkers
+252321,HS6,1,cement,cement,92.4,0.11,full,white portland
+252329,HS6,1,cement,cement,456.4,0.54,full,other portland
+252330,HS6,1,cement,cement,42.2,0.05,full,aluminous cement
+252390,HS6,1,cement,cement,51.9,0.06,full,other hydraulic cements
+6810,HS4,0,cement,cement,427.2,1.77,full,articles of cement/concrete - NOT covered
+280800,HS6,1,fert,fert_n,4.6,0.01,full,nitric acid
+2814,HS4,1,fert,fert_n,1073.5,1.26,full,ammonia
+283421,HS6,1,fert,fert_n,259.2,0.3,full,potassium nitrates
+3102,HS4,1,fert,fert_n,3751.8,4.41,full,nitrogenous fertilisers
+310510,HS6,1,fert,fert_n,22.2,0.03,full,NPK tablets/small packs
+310520,HS6,1,fert,fert_n,717.8,0.84,full,NPK
+310530,HS6,1,fert,fert_n,761.2,0.89,full,diammonium phosphate
+310540,HS6,1,fert,fert_n,318.0,0.37,full,monoammonium phosphate
+310551,HS6,1,fert,fert_n,32.9,0.04,full,other with nitrates+phosphates
+310559,HS6,1,fert,fert_n,174.1,0.2,full,other with N+P
+310590,HS6,1,fert,fert_n,78.2,0.09,full,other fertilisers
+310560,HS6,0,fert,fert_n,20.1,0.08,full,P+K only - EXPLICITLY EXCLUDED by Annex I
+3103,HS4,0,fert,fert_n,196.6,0.82,full,phosphatic fertilisers - NOT covered
+3104,HS4,0,fert,fert_n,860.7,3.57,full,potassic fertilisers - NOT covered
+280410,HS6,1,chem,chem,4.5,0.01,full,hydrogen
+260112,HS6,1,iron_ore,iron_ore,2089.5,2.45,full,agglomerated iron ores
+7201,HS4,1,steel72,ch72,880.7,1.03,full,pig iron
+720211,HS6,1,steel72,ch72,148.2,0.17,full,ferro-manganese high carbon - COVERED
+720219,HS6,1,steel72,ch72,106.4,0.12,full,ferro-manganese other - COVERED
+720221,HS6,0,steel72,ch72,162.4,0.67,full,ferro-silicon - EXCLUDED
+720229,HS6,0,steel72,ch72,20.8,0.09,full,ferro-silicon other - EXCLUDED
+720230,HS6,0,steel72,ch72,359.6,1.49,full,ferro-silico-manganese - EXCLUDED
+720250,HS6,0,steel72,ch72,21.0,0.09,full,ferro-silico-chromium - EXCLUDED
+720270,HS6,0,steel72,ch72,591.1,2.45,full,ferro-molybdenum - EXCLUDED
+720280,HS6,0,steel72,ch72,62.9,0.26,full,ferro-tungsten - EXCLUDED
+720291,HS6,0,steel72,ch72,25.3,0.1,full,ferro-titanium - EXCLUDED
+720292,HS6,0,steel72,ch72,73.0,0.3,full,ferro-vanadium - EXCLUDED
+720293,HS6,0,steel72,ch72,445.4,1.85,full,ferro-niobium - EXCLUDED
+720299,HS6,0,steel72,ch72,65.6,0.27,full,other ferro-alloys - EXCLUDED
+7203,HS4,1,steel72,ch72,397.3,0.47,full,ferrous products direct reduction
+7204,HS4,0,steel72,ch72,1292.9,5.36,full,ferrous waste and scrap - EXCLUDED
+7205,HS4,1,steel72,ch72,184.9,0.22,full,granules and powders
+7206,HS4,1,steel72,ch72,178.9,0.21,full,iron and non-alloy steel ingots
+7207,HS4,1,steel72,ch72,4042.7,4.75,full,semi-finished non-alloy
+7208,HS4,1,steel72,ch72,6204.4,7.29,full,flat-rolled hot
+7209,HS4,1,steel72,ch72,1538.3,1.81,full,flat-rolled cold
+7210,HS4,1,steel72,ch72,5202.2,6.11,full,flat-rolled clad/plated
+7211,HS4,1,steel72,ch72,62.7,0.07,full,flat-rolled narrow
+7212,HS4,1,steel72,ch72,216.8,0.25,full,flat-rolled narrow clad
+7213,HS4,1,steel72,ch72,1193.7,1.4,full,bars and rods hot-rolled
+7214,HS4,1,steel72,ch72,1156.8,1.36,full,other bars and rods
+7215,HS4,1,steel72,ch72,52.4,0.06,full,other bars and rods
+7216,HS4,1,steel72,ch72,589.0,0.69,full,angles shapes sections
+7217,HS4,1,steel72,ch72,630.9,0.74,full,wire
+7218,HS4,1,steel72,ch72,956.7,1.12,full,stainless ingots
+7219,HS4,1,steel72,ch72,2071.0,2.43,full,stainless flat >=600mm
+7220,HS4,1,steel72,ch72,416.9,0.49,full,stainless flat <600mm
+7221,HS4,1,steel72,ch72,155.0,0.18,full,stainless bars coils
+7222,HS4,1,steel72,ch72,761.2,0.89,full,stainless other bars
+7223,HS4,1,steel72,ch72,347.6,0.41,full,stainless wire
+7224,HS4,1,steel72,ch72,296.8,0.35,full,other alloy ingots
+7225,HS4,1,steel72,ch72,1562.6,1.84,full,other alloy flat >=600mm
+7226,HS4,1,steel72,ch72,78.4,0.09,full,other alloy flat <600mm
+7227,HS4,1,steel72,ch72,90.8,0.11,full,other alloy bars coils
+7228,HS4,1,steel72,ch72,1133.5,1.33,full,other alloy bars
+7229,HS4,1,steel72,ch72,326.3,0.38,full,other alloy wire
+7301,HS4,1,steel73,ch73,60.6,0.07,full,sheet piling
+7302,HS4,1,steel73,ch73,106.2,0.12,full,railway track material
+730300,HS6,1,steel73,ch73,124.1,0.15,full,cast iron tubes
+7304,HS4,1,steel73,ch73,1130.4,1.33,full,seamless tubes
+7305,HS4,1,steel73,ch73,344.7,0.4,full,other tubes >406.4mm
+7306,HS4,1,steel73,ch73,1645.6,1.93,full,other tubes
+7307,HS4,1,steel73,ch73,1930.6,2.27,full,tube fittings
+7308,HS4,1,steel73,ch73,5500.1,6.46,full,structures
+730900,HS6,1,steel73,ch73,186.6,0.22,full,reservoirs >300l
+7310,HS4,1,steel73,ch73,450.7,0.53,full,tanks <=300l
+731100,HS6,1,steel73,ch73,289.7,0.34,full,gas containers
+7318,HS4,1,steel73,ch73,5981.7,7.03,full,screws bolts nuts
+7326,HS4,1,steel73,ch73,6660.8,7.82,full,other articles of iron or steel
+7312,HS4,0,steel73,ch73,849.8,3.53,full,stranded wire rope - NOT covered
+7313,HS4,0,steel73,ch73,26.7,0.11,full,barbed wire - NOT covered
+7314,HS4,0,steel73,ch73,521.4,2.16,full,cloth grill netting - NOT covered
+7315,HS4,0,steel73,ch73,588.2,2.44,full,chain - NOT covered
+7316,HS4,0,steel73,ch73,31.2,0.13,full,anchors grapnels - NOT covered
+7317,HS4,0,steel73,ch73,187.0,0.78,full,nails tacks - NOT covered
+7319,HS4,0,steel73,ch73,28.1,0.12,full,sewing needles - NOT covered
+7320,HS4,0,steel73,ch73,519.4,2.15,full,springs - NOT covered
+7321,HS4,0,steel73,ch73,1215.8,5.04,full,stoves cookers - NOT covered
+7322,HS4,0,steel73,ch73,332.5,1.38,full,radiators - NOT covered
+7323,HS4,0,steel73,ch73,2120.1,8.8,full,table kitchen articles - NOT covered
+7324,HS4,0,steel73,ch73,353.1,1.46,full,sanitary ware - NOT covered
+7325,HS4,0,steel73,ch73,1081.9,4.49,full,other cast articles - NOT covered
+7601,HS4,1,alu76,ch76,8702.9,10.22,full,unwrought aluminium
+7603,HS4,1,alu76,ch76,76.6,0.09,full,powders and flakes
+7604,HS4,1,alu76,ch76,1531.9,1.8,full,bars rods profiles
+7605,HS4,1,alu76,ch76,508.9,0.6,full,wire
+7606,HS4,1,alu76,ch76,2486.1,2.92,full,plates sheets strip
+7607,HS4,1,alu76,ch76,1048.1,1.23,full,foil
+7608,HS4,1,alu76,ch76,158.8,0.19,full,tubes and pipes
+760900,HS6,1,alu76,ch76,173.9,0.2,full,tube fittings
+7610,HS4,1,alu76,ch76,1295.9,1.52,full,structures
+761100,HS6,1,alu76,ch76,7.1,0.01,full,reservoirs >300l
+7612,HS4,1,alu76,ch76,271.3,0.32,full,casks drums cans
+761300,HS6,1,alu76,ch76,142.0,0.17,full,gas containers
+7614,HS4,1,alu76,ch76,241.5,0.28,full,stranded wire cables
+7616,HS4,1,alu76,ch76,2455.8,2.88,full,other articles of aluminium
+7602,HS4,0,alu76,ch76,800.8,3.32,full,aluminium waste and scrap - NOT covered
+7615,HS4,0,alu76,ch76,857.8,3.56,full,table kitchen articles - NOT covered
+7403,HS4,0,othermetal,other_metal,2925.7,12.14,full,refined copper
+7407,HS4,0,othermetal,other_metal,337.8,1.4,full,copper bars rods
+7408,HS4,0,othermetal,other_metal,941.3,3.91,full,copper wire
+7409,HS4,0,othermetal,other_metal,533.8,2.21,full,copper plates sheets
+7411,HS4,0,othermetal,other_metal,653.9,2.71,full,copper tubes
+7412,HS4,0,othermetal,other_metal,692.8,2.87,full,copper fittings
+7502,HS4,0,othermetal,other_metal,1542.2,6.4,full,unwrought nickel
+7504,HS4,0,othermetal,other_metal,121.3,0.5,full,nickel powders
+7505,HS4,0,othermetal,other_metal,647.8,2.69,full,nickel bars rods
+7506,HS4,0,othermetal,other_metal,159.2,0.66,full,nickel plates sheets
+7507,HS4,0,othermetal,other_metal,146.8,0.61,full,nickel tubes
+7801,HS4,0,othermetal,other_metal,312.5,1.3,full,unwrought lead
+7804,HS4,0,othermetal,other_metal,33.5,0.14,full,lead plates sheets
+7806,HS4,0,othermetal,other_metal,30.0,0.12,full,other lead articles
+7901,HS4,0,othermetal,other_metal,35.1,0.15,full,unwrought zinc
+7904,HS4,0,othermetal,other_metal,8.1,0.03,full,zinc bars rods
+7905,HS4,0,othermetal,other_metal,3.4,0.01,full,zinc plates sheets
+7907,HS4,0,othermetal,other_metal,210.3,0.87,full,other zinc articles
+8001,HS4,0,othermetal,other_metal,598.5,2.48,full,unwrought tin
+8003,HS4,0,othermetal,other_metal,7.6,0.03,full,tin bars rods
+8007,HS4,0,othermetal,other_metal,23.4,0.1,full,other tin articles

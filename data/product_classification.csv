@@ -1,0 +1,127 @@
+code,cbam,sector,ctrl_group,note
+250700,1,cement,cement,kaolinic clays (Annex I: 25070080 only; HS6 is broader - FLAG)
+252310,1,cement,cement,cement clinkers
+252321,1,cement,cement,white portland
+252329,1,cement,cement,other portland
+252330,1,cement,cement,aluminous cement
+252390,1,cement,cement,other hydraulic cements
+6810,0,cement,cement,articles of cement/concrete - NOT covered
+280800,1,fert,fert_n,nitric acid
+2814,1,fert,fert_n,ammonia
+283421,1,fert,fert_n,potassium nitrates
+3102,1,fert,fert_n,nitrogenous fertilisers
+310510,1,fert,fert_n,NPK tablets/small packs
+310520,1,fert,fert_n,NPK
+310530,1,fert,fert_n,diammonium phosphate
+310540,1,fert,fert_n,monoammonium phosphate
+310551,1,fert,fert_n,other with nitrates+phosphates
+310559,1,fert,fert_n,other with N+P
+310590,1,fert,fert_n,other fertilisers
+310560,0,fert,fert_n,P+K only - EXPLICITLY EXCLUDED by Annex I
+3103,0,fert,fert_n,phosphatic fertilisers - NOT covered
+3104,0,fert,fert_n,potassic fertilisers - NOT covered
+280410,1,chem,chem,hydrogen
+260112,1,iron_ore,iron_ore,agglomerated iron ores
+7201,1,steel72,ch72,pig iron
+720211,1,steel72,ch72,ferro-manganese high carbon - COVERED
+720219,1,steel72,ch72,ferro-manganese other - COVERED
+720221,0,steel72,ch72,ferro-silicon - EXCLUDED
+720229,0,steel72,ch72,ferro-silicon other - EXCLUDED
+720230,0,steel72,ch72,ferro-silico-manganese - EXCLUDED
+720250,0,steel72,ch72,ferro-silico-chromium - EXCLUDED
+720270,0,steel72,ch72,ferro-molybdenum - EXCLUDED
+720280,0,steel72,ch72,ferro-tungsten - EXCLUDED
+720291,0,steel72,ch72,ferro-titanium - EXCLUDED
+720292,0,steel72,ch72,ferro-vanadium - EXCLUDED
+720293,0,steel72,ch72,ferro-niobium - EXCLUDED
+720299,0,steel72,ch72,other ferro-alloys - EXCLUDED
+7203,1,steel72,ch72,ferrous products direct reduction
+7204,0,steel72,ch72,ferrous waste and scrap - EXCLUDED
+7205,1,steel72,ch72,granules and powders
+7206,1,steel72,ch72,iron and non-alloy steel ingots
+7207,1,steel72,ch72,semi-finished non-alloy
+7208,1,steel72,ch72,flat-rolled hot
+7209,1,steel72,ch72,flat-rolled cold
+7210,1,steel72,ch72,flat-rolled clad/plated
+7211,1,steel72,ch72,flat-rolled narrow
+7212,1,steel72,ch72,flat-rolled narrow clad
+7213,1,steel72,ch72,bars and rods hot-rolled
+7214,1,steel72,ch72,other bars and rods
+7215,1,steel72,ch72,other bars and rods
+7216,1,steel72,ch72,angles shapes sections
+7217,1,steel72,ch72,wire
+7218,1,steel72,ch72,stainless ingots
+7219,1,steel72,ch72,stainless flat >=600mm
+7220,1,steel72,ch72,stainless flat <600mm
+7221,1,steel72,ch72,stainless bars coils
+7222,1,steel72,ch72,stainless other bars
+7223,1,steel72,ch72,stainless wire
+7224,1,steel72,ch72,other alloy ingots
+7225,1,steel72,ch72,other alloy flat >=600mm
+7226,1,steel72,ch72,other alloy flat <600mm
+7227,1,steel72,ch72,other alloy bars coils
+7228,1,steel72,ch72,other alloy bars
+7229,1,steel72,ch72,other alloy wire
+7301,1,steel73,ch73,sheet piling
+7302,1,steel73,ch73,railway track material
+730300,1,steel73,ch73,cast iron tubes
+7304,1,steel73,ch73,seamless tubes
+7305,1,steel73,ch73,other tubes >406.4mm
+7306,1,steel73,ch73,other tubes
+7307,1,steel73,ch73,tube fittings
+7308,1,steel73,ch73,structures
+730900,1,steel73,ch73,reservoirs >300l
+7310,1,steel73,ch73,tanks <=300l
+731100,1,steel73,ch73,gas containers
+7318,1,steel73,ch73,screws bolts nuts
+7326,1,steel73,ch73,other articles of iron or steel
+7312,0,steel73,ch73,stranded wire rope - NOT covered
+7313,0,steel73,ch73,barbed wire - NOT covered
+7314,0,steel73,ch73,cloth grill netting - NOT covered
+7315,0,steel73,ch73,chain - NOT covered
+7316,0,steel73,ch73,anchors grapnels - NOT covered
+7317,0,steel73,ch73,nails tacks - NOT covered
+7319,0,steel73,ch73,sewing needles - NOT covered
+7320,0,steel73,ch73,springs - NOT covered
+7321,0,steel73,ch73,stoves cookers - NOT covered
+7322,0,steel73,ch73,radiators - NOT covered
+7323,0,steel73,ch73,table kitchen articles - NOT covered
+7324,0,steel73,ch73,sanitary ware - NOT covered
+7325,0,steel73,ch73,other cast articles - NOT covered
+7601,1,alu76,ch76,unwrought aluminium
+7603,1,alu76,ch76,powders and flakes
+7604,1,alu76,ch76,bars rods profiles
+7605,1,alu76,ch76,wire
+7606,1,alu76,ch76,plates sheets strip
+7607,1,alu76,ch76,foil
+7608,1,alu76,ch76,tubes and pipes
+760900,1,alu76,ch76,tube fittings
+7610,1,alu76,ch76,structures
+761100,1,alu76,ch76,reservoirs >300l
+7612,1,alu76,ch76,casks drums cans
+761300,1,alu76,ch76,gas containers
+7614,1,alu76,ch76,stranded wire cables
+7616,1,alu76,ch76,other articles of aluminium
+7602,0,alu76,ch76,aluminium waste and scrap - NOT covered
+7615,0,alu76,ch76,table kitchen articles - NOT covered
+7403,0,othermetal,other_metal,refined copper
+7407,0,othermetal,other_metal,copper bars rods
+7408,0,othermetal,other_metal,copper wire
+7409,0,othermetal,other_metal,copper plates sheets
+7411,0,othermetal,other_metal,copper tubes
+7412,0,othermetal,other_metal,copper fittings
+7502,0,othermetal,other_metal,unwrought nickel
+7504,0,othermetal,other_metal,nickel powders
+7505,0,othermetal,other_metal,nickel bars rods
+7506,0,othermetal,other_metal,nickel plates sheets
+7507,0,othermetal,other_metal,nickel tubes
+7801,0,othermetal,other_metal,unwrought lead
+7804,0,othermetal,other_metal,lead plates sheets
+7806,0,othermetal,other_metal,other lead articles
+7901,0,othermetal,other_metal,unwrought zinc
+7904,0,othermetal,other_metal,zinc bars rods
+7905,0,othermetal,other_metal,zinc plates sheets
+7907,0,othermetal,other_metal,other zinc articles
+8001,0,othermetal,other_metal,unwrought tin
+8003,0,othermetal,other_metal,tin bars rods
+8007,0,othermetal,other_metal,other tin articles

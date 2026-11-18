@@ -1,0 +1,43 @@
+sector,code,level,note,ghg
+cement,25070080,CN8,Other kaolinic clays,CO2
+cement,252310,HS6,Cement clinkers,CO2
+cement,252321,HS6,White Portland cement,CO2
+cement,252329,HS6,Other Portland cement,CO2
+cement,252330,HS6,Aluminous cement,CO2
+cement,252390,HS6,Other hydraulic cements,CO2
+electricity,271600,HS6,Electrical energy,CO2
+fertilisers,280800,HS6,Nitric acid; sulphonitric acids,CO2+N2O
+fertilisers,2814,HS4,Ammonia anhydrous or in aqueous solution,CO2
+fertilisers,283421,HS6,Nitrates of potassium,CO2+N2O
+fertilisers,3102,HS4,Mineral or chemical fertilisers nitrogenous,CO2+N2O
+fertilisers,3105,HS4,NPK and other fertilisers EXCEPT 310560,CO2+N2O
+iron_steel,260112,HS6,Agglomerated iron ores and concentrates,CO2
+iron_steel,72,HS2,Iron and steel chapter EXCEPT 7202 except 720211/720219 AND EXCEPT 7204,CO2
+iron_steel,7301,HS4,Sheet piling; welded angles shapes sections,CO2
+iron_steel,7302,HS4,Railway or tramway track construction material,CO2
+iron_steel,730300,HS6,Tubes pipes hollow profiles of cast iron,CO2
+iron_steel,7304,HS4,Tubes pipes hollow profiles seamless,CO2
+iron_steel,7305,HS4,Other tubes and pipes circular ext diameter >406.4mm,CO2
+iron_steel,7306,HS4,Other tubes pipes hollow profiles,CO2
+iron_steel,7307,HS4,Tube or pipe fittings,CO2
+iron_steel,7308,HS4,Structures and parts of structures,CO2
+iron_steel,730900,HS6,Reservoirs tanks vats >300l,CO2
+iron_steel,7310,HS4,Tanks casks drums cans boxes <=300l,CO2
+iron_steel,731100,HS6,Containers for compressed or liquefied gas,CO2
+iron_steel,7318,HS4,Screws bolts nuts rivets washers,CO2
+iron_steel,7326,HS4,Other articles of iron or steel,CO2
+aluminium,7601,HS4,Unwrought aluminium,CO2+PFC
+aluminium,7603,HS4,Aluminium powders and flakes,CO2+PFC
+aluminium,7604,HS4,Aluminium bars rods and profiles,CO2+PFC
+aluminium,7605,HS4,Aluminium wire,CO2+PFC
+aluminium,7606,HS4,Aluminium plates sheets strip >0.2mm,CO2+PFC
+aluminium,7607,HS4,Aluminium foil <=0.2mm,CO2+PFC
+aluminium,7608,HS4,Aluminium tubes and pipes,CO2+PFC
+aluminium,760900,HS6,Aluminium tube or pipe fittings,CO2+PFC
+aluminium,7610,HS4,Aluminium structures and parts,CO2+PFC
+aluminium,761100,HS6,Aluminium reservoirs tanks vats >300l,CO2+PFC
+aluminium,7612,HS4,Aluminium casks drums cans boxes <=300l,CO2+PFC
+aluminium,761300,HS6,Aluminium containers for compressed or liquefied gas,CO2+PFC
+aluminium,7614,HS4,Stranded wire cables plaited bands of aluminium,CO2+PFC
+aluminium,7616,HS4,Other articles of aluminium,CO2+PFC
+chemicals,280410,HS6,Hydrogen,CO2

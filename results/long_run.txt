@@ -1,0 +1,16 @@
+MAIN SPEC, post Jan-Jun 2026, varying start of sample
+value, sample from 2015-01                                -14.5% [ -20.8,  -7.8] z= -4.06 N=682,566
+value, sample from 2017-01                                -15.3% [ -21.3,  -8.8] z= -4.42 N=557,301
+value, sample from 2019-01                                -15.8% [ -21.5,  -9.7] z= -4.82 N=432,270
+quantity, sample from 2015-01                             -21.3% [ -34.8,  -4.9] z= -2.49 N=678,534
+value, 2015+ excl. Mar2020-Dec2021 (COVID)                -15.5% [ -22.1,  -8.3] z= -4.05 N=565,408
+value, 2015+ excl. Feb-Dec 2022 (war/energy)              -13.9% [ -20.1,  -7.2] z= -3.91 N=621,791
+value, 2015+, post Jan-Aug 2026                           -12.9% [ -19.0,  -6.3] z= -3.72 N=693,588
+
+RI: true -20.2% z=-5.98; placebos n=108 mean=+1.6% sd=4.4 min=-11.3 max=13.0
+as negative: 0  p= 0.009174311926605505
+excl overlap Aug-Dec2025 n= 103 min -8.072591101113302 p= 0.009615384615384616
+non-overlapping (30m spacing): 3
+ p= 0.25
+placebos 2018-2019: {'min': -5.7, 'max': 5.5}
+DONE

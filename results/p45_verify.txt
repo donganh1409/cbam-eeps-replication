@@ -1,0 +1,54 @@
+panel cols ['partner', 'product', 'ym', 'value_eur', 'qty_100kg', 'cbam', 'sector', 'ctrl_group', 'post', 'did', 'pk', 'pt', 'k', 'p']
+raw cols ['partner', 'product', 'time', 'indicator', 'value']
+panel rows 442980 raw rows 470898
+months 2019-01 2026-08 partners 45 products 126 cbam share of products 0.595
+zero value share 0.511 NaN value 0
+VN 7208 2026-01: 36115982.0
+balanced? cells per partner-product-month constant: True
+drop AE:  -15.9%  z=-4.85
+drop AR:  -15.8%  z=-4.81
+drop AU:  -16.5%  z=-5.21
+drop BA:  -15.5%  z=-4.64
+drop BD:  -15.8%  z=-4.81
+drop BH:  -15.8%  z=-4.82
+drop BR:  -16.7%  z=-5.30
+drop BY:  -15.8%  z=-4.83
+drop CA:  -16.9%  z=-5.47
+drop CL:  -15.6%  z=-4.70
+drop CN:  -15.5%  z=-3.23
+drop DZ:  -15.8%  z=-4.82
+drop EG:  -15.6%  z=-4.68
+drop ET:  -15.8%  z=-4.82
+drop GB:  -16.3%  z=-4.56
+drop GE:  -15.6%  z=-4.72
+drop ID:  -16.7%  z=-5.33
+drop IL:  -15.7%  z=-4.72
+drop IN:  -15.0%  z=-4.45
+drop IR:  -15.8%  z=-4.79
+drop JP:  -15.8%  z=-4.71
+drop KE:  -15.8%  z=-4.82
+drop KR:  -16.0%  z=-4.78
+drop KZ:  -16.0%  z=-4.86
+drop MA:  -15.5%  z=-4.67
+drop MD:  -15.7%  z=-4.79
+drop MK:  -15.8%  z=-4.82
+drop MX:  -15.8%  z=-4.80
+drop MY:  -16.1%  z=-4.93
+drop NG:  -15.8%  z=-4.80
+drop OM:  -15.8%  z=-4.80
+drop PH:  -15.8%  z=-4.81
+drop PK:  -15.8%  z=-4.81
+drop QA:  -15.8%  z=-4.82
+drop RU:  -15.6%  z=-4.58
+drop SA:  -15.8%  z=-4.81
+drop TH:  -16.1%  z=-4.92
+drop TN:  -15.8%  z=-4.80
+drop TR:  -14.7%  z=-4.06
+drop TW:  -15.9%  z=-4.84
+drop UA:  -16.4%  z=-5.12
+drop US:  -14.7%  z=-4.30
+drop UZ:  -15.7%  z=-4.78
+drop VN:  -14.4%  z=-4.55
+drop ZA:  -15.8%  z=-4.75
+LOO range -16.9 -14.4 min |z| 3.23 share z<-1.96 1.0
+DONE
